@@ -124,3 +124,9 @@ This project can be embedded directly into the application layer of a new high-s
 欢迎补充具体算法实现、硬件对接代码或教学试点数据。接入真实学情时请只提供学习相关字段，不要提交私人信息。
 
 Contributions of concrete algorithm implementations, hardware integration code or teaching-pilot data are welcome. When connecting real learning data, provide learning-related fields only and never commit private information.
+
+## 许可证 / License
+
+本仓库以 MIT 许可证发布。软件按原样提供，不提供任何担保；作者不就使用本仓库内容产生的索赔、损害或其他责任负责。全文见 `LICENSE`。
+
+This repository is released under the MIT License. The software is provided as is, without warranty. The author is not liable for claims, damages, or other liability arising from use of this repository. See `LICENSE`.
